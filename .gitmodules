@@ -1,0 +1,6 @@
+[submodule "online-banking-frontend"]
+	path = online-banking-frontend
+	url = https://github.com/rushitha-kakumani29/online-banking-frontend.git
+[submodule "online-banking-backend"]
+	path = online-banking-backend
+	url = https://github.com/rushitha-kakumani29/online-banking-backend.git
